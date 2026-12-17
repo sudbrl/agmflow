@@ -56,6 +56,20 @@
         "isActive": true
     },
     {
+        "sn": 1509,
+        "agmId": 5658,
+        "companyId": 303,
+        "stockSymbol": "MLBBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "1d6745e5-7478-4c3c-995a-4c083f913c17.pdf",
+        "type": "AGM",
+        "agmName": "18th",
+        "agenda": "FY 2082/83 financial highlights, FY 2083/84 auditor appointment, dividends, bonus shares, capital expansion, and rights share issuance, alongside ordinary shareholder director elections, charter amendments, merger/acquisition and valuator appointments, board authority, book closure, and miscellaneous items.",
+        "agmDateBS": "2083-09-26",
+        "bookCloseDateBS": "2083-09-13",
+        "isActive": true
+    },
+    {
         "sn": 5,
         "agmId": 5632,
         "companyId": 976,
@@ -75,7 +89,7 @@
         "companyId": 577,
         "stockSymbol": "TVCL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "d4973df0-cba8-4486-911d-946be4a34be9.pdf",
         "type": "AGM",
         "agmName": "15th",
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Miscellaneous.",
@@ -145,7 +159,7 @@
         "companyId": 869,
         "stockSymbol": "IHL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "3130eba1-f577-4027-a0c8-3029aa34ec39.pdf",
         "type": "AGM",
         "agmName": "17th",
         "agenda": "Financial Highlights of FY 2082/83, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Miscellaneous.",
@@ -271,7 +285,7 @@
         "companyId": 1089,
         "stockSymbol": "SAIL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "a135c93b-2111-40a4-a0b0-485ba17baf57.pdf",
         "type": "AGM",
         "agmName": "4th",
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Approval on Appointment of Director, Approval/Acceptance of Company's Transactions, Addendum of Company's Objectives, Amendments on Articles, Authority to the Board of Directors, Book Closure and Miscellaneous.",
@@ -285,7 +299,7 @@
         "companyId": 580,
         "stockSymbol": "SPL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "e7a8a83e-090d-409f-9f56-e2a3024288ff.pdf",
         "type": "AGM",
         "agmName": "12th",
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Approval on Decisions/Work Actions Made by Board of Directors, Approval on Resignation/Appointment of Board of Members, Approval on the Issuance of 1:1 Ratio Right Share, Increment on Company's Authorized, Issued/Paid-Up Capital, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Miscellaneous.",
@@ -809,6 +823,20 @@
         "agenda": "Financial Highlights of FY2082/83, Change in Equity, Cash Dividend, Appointment of Auditor for the FY2083/84, Merger/Acquisition, Establishment of New Merger Board, Appointment of DDA, Authority to the Board of Directors, Book Closure and Others.",
         "agmDateBS": "2083-09-03",
         "bookCloseDateBS": "2083-08-18",
+        "isActive": true
+    },
+    {
+        "sn": 1510,
+        "agmId": 5659,
+        "companyId": 1017,
+        "stockSymbol": "MEPDL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "4th",
+        "agenda": "FY 2082/83 Financial Highlights, approving the Cash Dividend, and appointing Auditors for FY 2083/84.  Shareholders will also address the Independent Director’s appointment, election of ordinary shareholder directors, Board authority, book closure, and miscellaneous matters.",
+        "agmDateBS": "2083-09-02",
+        "bookCloseDateBS": "2083-09-16",
         "isActive": true
     },
     {
@@ -20969,34 +20997,6 @@
         "agenda": "Financial Highlight 2074/75, Appointment of Auditor, Election of BOD, Increment of Capital, Merger, 10.45% Bonus Share",
         "agmDateBS": "2075-12-23",
         "bookCloseDateBS": "2075-12-11",
-        "isActive": true
-    },
-    {
-        "sn": 1491,
-        "agmId": 3830,
-        "companyId": 339,
-        "stockSymbol": "SMB",
-        "fiscalYearBS": "2073/2074",
-        "fileName": "",
-        "type": "AGM",
-        "agmName": "4th",
-        "agenda": "Financial Highlight 2074/75, Appointment of Auditor, Election of BOD, Increment of Capital, 3:2 ratio right share issue",
-        "agmDateBS": "2075-12-23",
-        "bookCloseDateBS": "2075-12-07",
-        "isActive": true
-    },
-    {
-        "sn": 1492,
-        "agmId": 2046,
-        "companyId": 2,
-        "stockSymbol": "ADBL",
-        "fiscalYearBS": "2074/2075",
-        "fileName": "",
-        "type": "AGM",
-        "agmName": "12th",
-        "agenda": "Financial Highlight 2074/75, Appointment of Auditor, 6% Bonus Share and 15.053% Cash Dividend, Election of BOD",
-        "agmDateBS": "2075-12-15",
-        "bookCloseDateBS": "2075-11-16",
         "isActive": true
     }
 ]
