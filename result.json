@@ -14,6 +14,20 @@
         "isActive": true
     },
     {
+        "sn": 21,
+        "agmId": 5615,
+        "companyId": 238,
+        "stockSymbol": "HDL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "85e4478e-455e-4a09-ad10-47b9578ba23f.pdf",
+        "type": "AGM",
+        "agmName": "26th",
+        "agenda": "The AGM will consider the board’s proposal to distribute 20% bonus shares and a cash dividend of NPR 5 per paid-up share, inclusive of dividend tax, from FY 2082/83 profits and retained earnings. The shareholder register will close on Poush 21, 2083.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-21",
+        "isActive": true
+    },
+    {
         "sn": 2,
         "agmId": 5631,
         "companyId": 240,
@@ -25,6 +39,34 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Retained Earnings, Cash Dividend, Approval on Transactions Details with Basic Shareholders/Institutions, Appointment of Independent Director, Election of Directors Including Female Representative, Establishment of Board of Directors, Agreement with Bank/Financial Institutions for the Loan Facilities Excess than Paid-Up Capital and Free Reserve as per Company's Objectives, Authority to the Board of Directors, Bonus Share, Amendment on Articles, Increment on Issued/Paid-Up Capital, Production of Solar Power Plant, Book Closure and Others.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-07",
+        "isActive": true
+    },
+    {
+        "sn": 1511,
+        "agmId": 5660,
+        "companyId": 343,
+        "stockSymbol": "SWBBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "25th",
+        "agenda": "Financial Highlights of FY2082/83, Cash Dividend, Appointment of Auditors for the FY2083/84, Election and Appointment of Director from Ordinary Shareholders on a Vacant Post, Bonus Share, Increment on Issued/Paid-Up Capital, Amendment on Articles/Memorandum, Authority to the Board of Directors or the Nominated Representative, Merger/Acquisition, Book Closure and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-16",
+        "isActive": true
+    },
+    {
+        "sn": 1512,
+        "agmId": 5662,
+        "companyId": 842,
+        "stockSymbol": "MKHC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "a8ed53f0-11e1-4b53-9add-52022582a2e3.pdf",
+        "type": "AGM",
+        "agmName": "10th",
+        "agenda": "Financila Highlights For FY 2082/83 and auditor, ratify Board actions, review Board allowances, and cover miscellaneous and Bookclose .",
+        "agmDateBS": "2083-09-28",
+        "bookCloseDateBS": "2083-09-20",
         "isActive": true
     },
     {
@@ -179,6 +221,20 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Election of Directors from Promoter/Ordinary Shareholders, Regarding Investment Details, Book Closure and Others.",
         "agmDateBS": "2083-09-24",
         "bookCloseDateBS": "2083-09-14",
+        "isActive": true
+    },
+    {
+        "sn": 1513,
+        "agmId": 5661,
+        "companyId": 164,
+        "stockSymbol": "KPCL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "21c00ee9-747f-4285-bfac-62c999f15a47.pdf",
+        "type": "AGM",
+        "agmName": "19th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Approval on Decision Made by Board of Directors for the FY2082/83, Election of Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-24",
+        "bookCloseDateBS": "2083-09-13",
         "isActive": true
     },
     {
@@ -406,20 +462,6 @@
         "isActive": true
     },
     {
-        "sn": 21,
-        "agmId": 5615,
-        "companyId": 238,
-        "stockSymbol": "HDL",
-        "fiscalYearBS": "2082/2083",
-        "fileName": "85e4478e-455e-4a09-ad10-47b9578ba23f.pdf",
-        "type": "AGM",
-        "agmName": "26th",
-        "agenda": "The AGM will consider the board’s proposal to distribute 20% bonus shares and a cash dividend of NPR 5 per paid-up share, inclusive of dividend tax, from FY 2082/83 profits and retained earnings. The shareholder register will close on Poush 21, 2083.",
-        "agmDateBS": "2083-09-21",
-        "bookCloseDateBS": "2083-08-24",
-        "isActive": true
-    },
-    {
         "sn": 22,
         "agmId": 5599,
         "companyId": 149,
@@ -532,20 +574,6 @@
         "isActive": true
     },
     {
-        "sn": 30,
-        "agmId": 5648,
-        "companyId": 856,
-        "stockSymbol": "MAKAR",
-        "fiscalYearBS": "2082/2083",
-        "fileName": "1b936dc0-b022-4720-8eb4-50a42593848c.pdf",
-        "type": "AGM",
-        "agmName": "18th",
-        "agenda": "FY 2082/83 financial highlights, appointing FY 2083/84 auditors, and approving cash dividends, bonus shares, and capital increments, alongside electing directors, authorizing the Board, amending the MOA/AOA, announcing book closure, and miscellaneous matters.",
-        "agmDateBS": "2083-09-17",
-        "bookCloseDateBS": "2083-09-02",
-        "isActive": true
-    },
-    {
         "sn": 31,
         "agmId": 5624,
         "companyId": 856,
@@ -571,6 +599,20 @@
         "agenda": "Kalinchowk Hydropower’s AGM agenda covers FY 2082/83 financials, auditor appointment for FY 2083/84, ratification of IPO and other board decisions, authorization for new project investments, election of six directors, book closure, and miscellaneous matters.",
         "agmDateBS": "2083-09-16",
         "bookCloseDateBS": "2083-09-03",
+        "isActive": true
+    },
+    {
+        "sn": 1514,
+        "agmId": 5595,
+        "companyId": 578,
+        "stockSymbol": "SSHL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "6240b752-0bbd-47d7-8d06-2fb2ba55c079.pdf",
+        "type": "AGM",
+        "agmName": "9th and 10th",
+        "agenda": "FY2081/82 & 2082/83, Appointment of Auditors for the FY2082/83 & 2083/84, Appointment of Directors, Amendment on Memorandum, Book Closure and Miscellaneous. Bookclose Date\t2026/12/02 AD (2083/08/16 BS) % Cash Dividend\t % Bonus Share\t Right Share Ratio\t Date\t2026/12/14 AD (2083/08/28 BS) Venue\tQuality Banquet, Buddhanagar, Kathmandu Time\t11:00 AM",
+        "agmDateBS": "2083-09-16",
+        "bookCloseDateBS": "2083-08-16",
         "isActive": true
     },
     {
@@ -20955,48 +20997,6 @@
         "agenda": "Financial Highlight 2074/75, Appointment of Auditor",
         "agmDateBS": "2075-12-28",
         "bookCloseDateBS": "2075-12-15",
-        "isActive": true
-    },
-    {
-        "sn": 1488,
-        "agmId": 3647,
-        "companyId": 571,
-        "stockSymbol": "SAPDBL",
-        "fiscalYearBS": "2074/2075",
-        "fileName": "",
-        "type": "SGM",
-        "agmName": "SGM",
-        "agenda": "Merger with Kabeli Bikas Bank Limited",
-        "agmDateBS": "2075-12-27",
-        "bookCloseDateBS": "2075-10-04",
-        "isActive": true
-    },
-    {
-        "sn": 1489,
-        "agmId": 3609,
-        "companyId": 331,
-        "stockSymbol": "SLBSL",
-        "fiscalYearBS": "2074/2075",
-        "fileName": "",
-        "type": "AGM",
-        "agmName": "5th",
-        "agenda": "Financial Highlight 2074/75, Appointment of Auditor, Election of BOD",
-        "agmDateBS": "2075-12-24",
-        "bookCloseDateBS": "2075-12-11",
-        "isActive": true
-    },
-    {
-        "sn": 1490,
-        "agmId": 2995,
-        "companyId": 303,
-        "stockSymbol": "MLBBL",
-        "fiscalYearBS": "2074/2075",
-        "fileName": "",
-        "type": "AGM",
-        "agmName": "10th",
-        "agenda": "Financial Highlight 2074/75, Appointment of Auditor, Election of BOD, Increment of Capital, Merger, 10.45% Bonus Share",
-        "agmDateBS": "2075-12-23",
-        "bookCloseDateBS": "2075-12-11",
         "isActive": true
     }
 ]
