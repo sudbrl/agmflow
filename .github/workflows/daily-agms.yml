@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: update-agms
-  cancel-in-progress: false
+  cancel-in-progress: false   # queue runs instead of running them in parallel
 
 jobs:
   update:
@@ -38,8 +38,19 @@ jobs:
           git add result.json last_run.txt
           if git diff --cached --quiet; then
             echo "No changes to commit"
-          else
-            git commit -m "Update AGM data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            exit 0
           fi
+          git commit -m "Update AGM data ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+
+          # Retry the push; on conflict, prefer this run's fresh files
+          for attempt in 1 2 3 4 5; do
+            echo "Push attempt $attempt"
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+              echo "Pushed successfully"
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          echo "Push failed after 5 attempts"
+          exit 1
