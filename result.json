@@ -140,6 +140,34 @@
         "isActive": true
     },
     {
+        "sn": 2304,
+        "agmId": 5672,
+        "companyId": 237,
+        "stockSymbol": "BNL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "e3ca3e72-7eac-4075-b8c8-f92a431ea82d.pdf",
+        "type": "AGM",
+        "agmName": "48th",
+        "agenda": "FY 2083/84 auditor appointment, and 1 public director election, special items proposing a NPR 200/share cash dividend and a NPR 50 crore long-term loan for CAN Line capex, and questions/proxies due 48 hours beforehand via investorrelations@coca-cola.com.np or Nabil Investment Banking Ltd.",
+        "agmDateBS": "2083-09-27",
+        "bookCloseDateBS": "2083-09-10",
+        "isActive": true
+    },
+    {
+        "sn": 2305,
+        "agmId": 5673,
+        "companyId": 236,
+        "stockSymbol": "BNT",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "00002cfc-b91c-45b3-828c-60081ce77df2.pdf",
+        "type": "AGM",
+        "agmName": "40th",
+        "agenda": "Approving the proposed 200% cash dividend for FY 2082/83, alongside standard statutory approvals such as the FY 2082/83 financial statements, the Board's annual report, auditor appointment/remuneration, and any miscellaneous items.",
+        "agmDateBS": "2083-09-27",
+        "bookCloseDateBS": "2083-09-10",
+        "isActive": true
+    },
+    {
         "sn": 2298,
         "agmId": 5671,
         "companyId": 731,
