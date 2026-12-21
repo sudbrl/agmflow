@@ -42,6 +42,20 @@
         "isActive": true
     },
     {
+        "sn": 2306,
+        "agmId": 5674,
+        "companyId": 171,
+        "stockSymbol": "PPCL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "638c49ac-ba3a-461e-8940-d952185079dc.pdf",
+        "type": "AGM",
+        "agmName": "11th",
+        "agenda": "FY 2082/83 financial statements, appointing the auditor for FY 2083/84, and miscellaneous items. Shareholders holding shares traded up to Poush 16, 2083 BS are eligible to attend, and proxy forms or speaking requests are due at least 48 hours prior.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 2,
         "agmId": 5631,
         "companyId": 240,
@@ -243,7 +257,7 @@
         "companyId": 1022,
         "stockSymbol": "JHAPA",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "3e0fe239-0880-415a-be57-e6f12d896301.pdf",
         "type": "AGM",
         "agmName": "8th",
         "agenda": "Financial Highlights of FY2082/83, Consolidated Reports of Assisting Company Jhapa Agro Industries Pvt. Limited for the FY2082/83, Appointment of Auditors for the FY 2083/84, Approval on Decisions Made by Board of Directors for the FY2082/83, Amendment on Memorandum, Book Closure and Others.",
@@ -291,6 +305,20 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Miscellaneous.",
         "agmDateBS": "2083-09-26",
         "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2307,
+        "agmId": 5675,
+        "companyId": 179,
+        "stockSymbol": "UNHPL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "dc8e684f-a31d-4d16-b9ee-7a54ce4a7654.pdf",
+        "type": "AGM",
+        "agmName": "20th",
+        "agenda": "FY 2083/84 auditor, and filling a vacant director seat, alongside special resolutions for 4.5% bonus shares (NPR 3,37,50,000 excluding tax), board remuneration/facilities, and regulatory authorization to coordinate bonus and right share issuances.",
+        "agmDateBS": "2083-09-26",
+        "bookCloseDateBS": "2083-09-14",
         "isActive": true
     },
     {
