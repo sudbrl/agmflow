@@ -47,12 +47,26 @@
         "companyId": 807,
         "stockSymbol": "PPL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "a0b9ee76-f40e-4172-ad2a-15b105e58c44.pdf",
         "type": "AGM",
         "agmName": "10th",
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2320,
+        "agmId": 5688,
+        "companyId": 795,
+        "stockSymbol": "SWMF",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "15th",
+        "agenda": "FY2082/83 financial highlights and a 32% cash dividend, alongside appointing FY2083/84 auditors, electing one public-shareholder director, amending the MoA/AoA",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-16",
         "isActive": true
     },
     {
@@ -103,7 +117,7 @@
         "companyId": 861,
         "stockSymbol": "MCHL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "027c9a8e-6dd1-43d4-8454-26525e3abff9.pdf",
         "type": "AGM",
         "agmName": "6th",
         "agenda": "Financial Highlight of FY2082/83, Appointment of Auditors for the FY2083/84, Establishment of Board of Directors, Addendum on Company's Objectives, Amendment on Articles/Memorandum, Continuity for the Issuance of 1:1 Ratio Right Share, Authority to the Board of Directors, Book Closure and Others.",
@@ -165,6 +179,20 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Election of Directors from Promoter/Ordinary Shareholders, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-14",
+        "isActive": true
+    },
+    {
+        "sn": 2321,
+        "agmId": 5690,
+        "companyId": 628,
+        "stockSymbol": "SHEL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "016aa38d-8fe6-49ff-9118-2576c77959fe.PDF",
+        "type": "AGM",
+        "agmName": "17th",
+        "agenda": "FY 2083/084) for both the AGM and dividend distribution, without listing specific agenda items or dividend percentages, with copies sent to the Office of the Company Registrar, SEBON, CDSC, and NIMB Ace Capital Limited under Company Secretary Bishnu Prasad Regmi.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-15",
         "isActive": true
     },
     {
@@ -277,6 +305,20 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Election of Directors from Promoter/Ordinary Shareholders, Merger, Acquisition, Due Diligence Audit (DDA), Appointment of Valuators, Memorandum of Understanding (MOU), Authority to the Board of Directors, Book Closure and Others.",
         "agmDateBS": "2083-09-28",
         "bookCloseDateBS": "2083-09-14",
+        "isActive": true
+    },
+    {
+        "sn": 2322,
+        "agmId": 5689,
+        "companyId": 322,
+        "stockSymbol": "NMBMF",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "14th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Merger/Acquisition, Establishment of Committee, Appointment of Valuators, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-28",
+        "bookCloseDateBS": "2083-09-20",
         "isActive": true
     },
     {
@@ -397,7 +439,7 @@
         "companyId": 694,
         "stockSymbol": "SPHL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "27523ea5-4ab6-448a-9405-e4541d663280.pdf",
         "type": "AGM",
         "agmName": "10th",
         "agenda": "Financial Highlight of FY2082/83, Appointed Auditors for the FY2083/84, Election of Directors, Issuance of 1:0.74 Ratio Right Share, Utilization of Payment Received from Right Share, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
