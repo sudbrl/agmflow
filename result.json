@@ -14,6 +14,20 @@
         "isActive": true
     },
     {
+        "sn": 2308,
+        "agmId": 5676,
+        "companyId": 66,
+        "stockSymbol": "JBBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "7f3c68b2-6749-40b0-a0b4-1aeb2e470add.pdf",
+        "type": "AGM",
+        "agmName": "19th",
+        "agenda": "Financial Highlights of FY2082/83, Consolidated Financial Statement of the Assisting Company Jyoti Capital Limited for the FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
         "sn": 1,
         "agmId": 5608,
         "companyId": 762,
@@ -39,6 +53,20 @@
         "agenda": "The AGM will consider the board’s proposal to distribute 20% bonus shares and a cash dividend of NPR 5 per paid-up share, inclusive of dividend tax, from FY 2082/83 profits and retained earnings. The shareholder register will close on Poush 21, 2083.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-21",
+        "isActive": true
+    },
+    {
+        "sn": 2309,
+        "agmId": 5677,
+        "companyId": 986,
+        "stockSymbol": "HFIN",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "034ef51b-53af-412b-828e-8e9985adeeff.pdf",
+        "type": "AGM",
+        "agmName": "3rd",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Election of Directors from Ordinary Shareholders and Establishment of Board of Directors, Acceptance for the Excess Loan Rather than Paid-Up Capital and Free Reserve, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-17",
         "isActive": true
     },
     {
@@ -109,6 +137,20 @@
         "agenda": "Financila Highlights For FY 2082/83 and auditor, ratify Board actions, review Board allowances, and cover miscellaneous and Bookclose .",
         "agmDateBS": "2083-09-28",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2310,
+        "agmId": 5678,
+        "companyId": 233,
+        "stockSymbol": "NTC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "19th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Election of Director from Ordinary Shareholders, Amendment on Articles/Memorandum, Book Closure and Others.",
+        "agmDateBS": "2083-09-28",
+        "bookCloseDateBS": "2083-09-18",
         "isActive": true
     },
     {
