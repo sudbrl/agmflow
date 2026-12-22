@@ -42,6 +42,34 @@
         "isActive": true
     },
     {
+        "sn": 2311,
+        "agmId": 5681,
+        "companyId": 807,
+        "stockSymbol": "PPL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "10th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2312,
+        "agmId": 5683,
+        "companyId": 153,
+        "stockSymbol": "AKPL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "f9f64d18-5c43-4797-a9b9-1b6af9e2c0f9.pdf",
+        "type": "AGM",
+        "agmName": "16th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Election on Directors, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 21,
         "agmId": 5615,
         "companyId": 238,
@@ -70,6 +98,20 @@
         "isActive": true
     },
     {
+        "sn": 2313,
+        "agmId": 5680,
+        "companyId": 861,
+        "stockSymbol": "MCHL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "6th",
+        "agenda": "Financial Highlight of FY2082/83, Appointment of Auditors for the FY2083/84, Establishment of Board of Directors, Addendum on Company's Objectives, Amendment on Articles/Memorandum, Continuity for the Issuance of 1:1 Ratio Right Share, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 2306,
         "agmId": 5674,
         "companyId": 171,
@@ -81,6 +123,20 @@
         "agenda": "FY 2082/83 financial statements, appointing the auditor for FY 2083/84, and miscellaneous items. Shareholders holding shares traded up to Poush 16, 2083 BS are eligible to attend, and proxy forms or speaking requests are due at least 48 hours prior.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2314,
+        "agmId": 5682,
+        "companyId": 44,
+        "stockSymbol": "PCBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "da3b2905-d49f-49c2-9142-3f5e06ac3151.pdf",
+        "type": "AGM",
+        "agmName": "19th",
+        "agenda": "The AGM will cover financial highlights, auditor appointment, dividend and bonus share distribution, director appointments, capital increment, amendments to the Memorandum, Board authorization, book closure, and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-20",
         "isActive": true
     },
     {
@@ -98,6 +154,20 @@
         "isActive": true
     },
     {
+        "sn": 2315,
+        "agmId": 5685,
+        "companyId": 143,
+        "stockSymbol": "SIFC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "e586f948-2b81-42b2-88ab-97474a639324.pdf",
+        "type": "AGM",
+        "agmName": "32nd",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Election of Directors from Promoter/Ordinary Shareholders, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-14",
+        "isActive": true
+    },
+    {
         "sn": 1511,
         "agmId": 5660,
         "companyId": 343,
@@ -112,12 +182,54 @@
         "isActive": true
     },
     {
+        "sn": 2316,
+        "agmId": 5686,
+        "companyId": 150,
+        "stockSymbol": "TRH",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "ab061de3-8f36-430a-b6b9-910e0964fad3.pdf",
+        "type": "AGM",
+        "agmName": "30th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Appointment/Election of Directors from Promoter/Ordinary Shareholders Including Independent Director Book Closure and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-22",
+        "isActive": true
+    },
+    {
+        "sn": 2317,
+        "agmId": 5687,
+        "companyId": 780,
+        "stockSymbol": "ENL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "03acd07f-4c84-41ac-bfb8-328860aafe21.pdf",
+        "type": "AGM",
+        "agmName": "11th",
+        "agenda": "FY 2082/83 financial highlights and consolidated reports for FY2083/84 auditor appointment, director election/nomination, a 1:0.5 right share issue and capital increase, MoA/AoA amendments, Board authorization, book closure, and miscellaneous items.",
+        "agmDateBS": "2083-09-28",
+        "bookCloseDateBS": "2083-09-15",
+        "isActive": true
+    },
+    {
+        "sn": 2318,
+        "agmId": 5684,
+        "companyId": 924,
+        "stockSymbol": "HATHY",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "deaef5cb-c342-4504-9f53-55bb3307f21b.pdf",
+        "type": "AGM",
+        "agmName": "18th",
+        "agenda": "Financial Highlights of FY2082/83, Consolidated Report of Assisting Company Hathway Stock Dealer for the FY2082/83, Cash Dividend, Appointment of Auditors for the FY2083/84, Approval on Decisions Made by Board of Directors for the Appointment of Directors on a Vacant Post for the Remaining Tenure, Bonus Share, Increment on Company's Issued/Paid-Up Capital, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-28",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 2296,
         "agmId": 5666,
         "companyId": 232,
         "stockSymbol": "HIDCL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "3b473fd6-4d99-4107-ad2d-fc3bfe66d1ed.pdf",
         "type": "AGM",
         "agmName": "15th",
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Appointment of Independent Director, Amendment on Articles/Memorandum, Book Closure and Others.",
@@ -151,6 +263,20 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Election of Director from Ordinary Shareholders, Amendment on Articles/Memorandum, Book Closure and Others.",
         "agmDateBS": "2083-09-28",
         "bookCloseDateBS": "2083-09-18",
+        "isActive": true
+    },
+    {
+        "sn": 2319,
+        "agmId": 5679,
+        "companyId": 132,
+        "stockSymbol": "NFS",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "cf1e1d66-d9e0-4e40-8e8a-5864106bdc65.pdf",
+        "type": "AGM",
+        "agmName": "34th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Election of Directors from Promoter/Ordinary Shareholders, Merger, Acquisition, Due Diligence Audit (DDA), Appointment of Valuators, Memorandum of Understanding (MOU), Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-28",
+        "bookCloseDateBS": "2083-09-14",
         "isActive": true
     },
     {
@@ -243,7 +369,7 @@
         "companyId": 979,
         "stockSymbol": "MATRI",
         "fiscalYearBS": "2082/2083",
-        "fileName": "ee321b68-f282-419d-8363-19442e112154.pdf",
+        "fileName": "3c1386cc-8179-4359-9ea0-ab1ca598a7e8.pdf",
         "type": "AGM",
         "agmName": "8th",
         "agenda": "Financial Highlights of FY2082/83, Change in Equity, Appointment of Auditors for the FY2083/84, Issuance of Further Public Offering (FPO), Increment on Capital, Issuance of 1:1 Ratio Right Share, Merger/Acquisition, Due Diligence Audit (DDA), Appointment of Valuators, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
@@ -1083,7 +1209,7 @@
         "companyId": 325,
         "stockSymbol": "RSDC",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "51a8fd38-539f-45c6-9d13-7ff926ec9d8a.pdf",
         "type": "AGM",
         "agmName": "13th",
         "agenda": "Financial Highlights of FY2082/83, Change in Equity, Cash Dividend, Appointment of Auditor for the FY2083/84, Merger/Acquisition, Establishment of New Merger Board, Appointment of DDA, Authority to the Board of Directors, Book Closure and Others.",
