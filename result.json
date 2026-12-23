@@ -56,6 +56,34 @@
         "isActive": true
     },
     {
+        "sn": 2338,
+        "agmId": 5707,
+        "companyId": 864,
+        "stockSymbol": "DOLTI",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "c05a0464-22cd-4a31-bf99-73f68d9583de.jpeg",
+        "type": "AGM",
+        "agmName": "6th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Approval and Acceptance on Decisions, Work Actions Made by Board of Directors, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-21",
+        "isActive": true
+    },
+    {
+        "sn": 2339,
+        "agmId": 5708,
+        "companyId": 58,
+        "stockSymbol": "EDBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "4e57eed8-a8c5-43ac-bfd4-0311d4ba0ff3.pdf",
+        "type": "AGM",
+        "agmName": "21st",
+        "agenda": "FY 2082/83 annual report presented by the Chairperson on behalf of the Board. Bookclose and Dividend.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-16",
+        "isActive": true
+    },
+    {
         "sn": 2326,
         "agmId": 5701,
         "companyId": 273,
@@ -135,6 +163,20 @@
         "type": "AGM",
         "agmName": "17th",
         "agenda": "Financial Highlights of FY2081/82, Appointment of Auditors for the FY2082/83, Election of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2340,
+        "agmId": 5706,
+        "companyId": 828,
+        "stockSymbol": "RIDI",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "74e98469-7341-4abe-a7fa-d4a87db3ff76.pdf",
+        "type": "AGM",
+        "agmName": "25th",
+        "agenda": "FY 2082/83 Financials, Auditor Appointment, Cash Dividend & Bonus Shares, Director Election, Capital Increase, MOA/AOA Amendment, Board Authorization, Iwakhola Project Loan, Book Closure & Misc.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-17",
         "isActive": true
@@ -291,6 +333,20 @@
         "agenda": "The AGM will cover financial highlights, auditor appointment, dividend and bonus share distribution, director appointments, capital increment, amendments to the Memorandum, Board authorization, book closure, and Others.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2341,
+        "agmId": 5709,
+        "companyId": 329,
+        "stockSymbol": "SMATA",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "fffb34da-65af-429d-99a7-583d5a163e54.pdf",
+        "type": "AGM",
+        "agmName": "13th",
+        "agenda": "Financial Highlights of 2082/83, Appointment of Auditors for the FY2083/84, Merger/Acquisition, DDA, Increment on Company's Capital, Discussion, Decisions and to Get Permission for the Issuance of Right Share, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-17",
         "isActive": true
     },
     {
@@ -1405,7 +1461,7 @@
         "companyId": 82,
         "stockSymbol": "MDB",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "58d2184e-b407-48b3-b450-71f9ba2450fc.pdf",
         "type": "AGM",
         "agmName": "21st",
         "agenda": "Review FY 2082/83 financial highlights, appoint auditors for FY 2083/84, approve cash dividend and bonus shares, and elect promoter directors. Consider an increase in authorized capital, conversion of authorized, issued and paid-up capital, amendments to the Articles, delegation of authority, merger or acquisition, appointment of valuators, book closure, and other matters.",
