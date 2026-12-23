@@ -1,5 +1,33 @@
 [
     {
+        "sn": 2323,
+        "agmId": 5699,
+        "companyId": 108,
+        "stockSymbol": "BFC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "d98da4c4-d0e6-4c27-bd01-688969fff5b2.pdf",
+        "type": "AGM",
+        "agmName": "30th",
+        "agenda": "Financial Highlights of FY 2082/83 and Bookclose",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-21",
+        "isActive": true
+    },
+    {
+        "sn": 2324,
+        "agmId": 5702,
+        "companyId": 620,
+        "stockSymbol": "CGH",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "3b0fd246-6bba-448e-bf1d-2abf64b27b2e.pdf",
+        "type": "AGM",
+        "agmName": "17th",
+        "agenda": "Book closure 2083/09/13, no dividend), covering FY 2082/083 financials and audit, FY 2083/084 auditor appointment, director elections, MOA/AOA amendment authority, and miscellaneous items",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-13",
+        "isActive": true
+    },
+    {
         "sn": 1515,
         "agmId": 5663,
         "companyId": 158,
@@ -14,6 +42,34 @@
         "isActive": true
     },
     {
+        "sn": 2325,
+        "agmId": 5703,
+        "companyId": 877,
+        "stockSymbol": "CITY",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "f921e1e6-f36f-4a86-8c14-997f8a2df0f2.pdf",
+        "type": "AGM",
+        "agmName": "11th",
+        "agenda": "FY 2082/83 Board Report, Financial Statements, and Auditor's Report, appointment and remuneration of the FY 2083/84 auditor, and ratification of director appointment(s), followed by miscellaneous discussion items (non-voting; written notice required 7 working days in advance.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2326,
+        "agmId": 5701,
+        "companyId": 273,
+        "stockSymbol": "FOWAD",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "961ab5b7-90cf-4821-98c6-2683b4b1f91a.pdf",
+        "type": "AGM",
+        "agmName": "14th",
+        "agenda": "FY 2082/83 annual report and financial statements and appointing the FY 2083/84 auditor. Special resolutions authorize a rights issue, MOA/AOA amendments, and Class \"D\" merger/acquisition steps, with no dividend proposed in the notice.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-16",
+        "isActive": true
+    },
+    {
         "sn": 2308,
         "agmId": 5676,
         "companyId": 66,
@@ -25,6 +81,20 @@
         "agenda": "Financial Highlights of FY2082/83, Consolidated Financial Statement of the Assisting Company Jyoti Capital Limited for the FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2327,
+        "agmId": 5691,
+        "companyId": 808,
+        "stockSymbol": "NIMB",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "6cfd59da-71bd-4bda-82dd-90a3e1d84a6b.pdf",
+        "type": "AGM",
+        "agmName": "40th",
+        "agenda": "Financial Highlights of FY2082/83, Consolidated Reports of Assisting Company NIMB Ace Capital Limited and NIMB Stock Markets Limited for the FY2082/83, Appointment of Auditors for the FY 2083/84, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-16",
         "isActive": true
     },
     {
@@ -56,6 +126,20 @@
         "isActive": true
     },
     {
+        "sn": 2328,
+        "agmId": 5697,
+        "companyId": 138,
+        "stockSymbol": "RLFL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "401d3563-7d52-4b6c-b599-da2cfc39d396.jpg",
+        "type": "AGM",
+        "agmName": "17th",
+        "agenda": "Financial Highlights of FY2081/82, Appointment of Auditors for the FY2082/83, Election of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 2320,
         "agmId": 5688,
         "companyId": 795,
@@ -65,6 +149,20 @@
         "type": "AGM",
         "agmName": "15th",
         "agenda": "FY2082/83 financial highlights and a 32% cash dividend, alongside appointing FY2083/84 auditors, electing one public-shareholder director, amending the MoA/AoA",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-16",
+        "isActive": true
+    },
+    {
+        "sn": 2329,
+        "agmId": 5692,
+        "companyId": 793,
+        "stockSymbol": "USHEC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "11th",
+        "agenda": "The AGM will cover financial results, dividends and bonus shares, auditor appointment, director elections, investment in Blue Energy Limited, capital increment, amendments to company regulations, book closure, and Others.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-16",
         "isActive": true
@@ -112,6 +210,20 @@
         "isActive": true
     },
     {
+        "sn": 2330,
+        "agmId": 5700,
+        "companyId": 78,
+        "stockSymbol": "LBBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "dee40364-4531-41c0-a966-28fe0892b4f9.pdf",
+        "type": "AGM",
+        "agmName": "19th",
+        "agenda": "Approve 4% bonus shares (NPR 14,49,47,126.48), amend the MOA (Section 5(kha) & (ga)) for post-bonus capital (check the OCR-garbled NPR 3,75,86,25,288.38 notice figure against NPR 3,62,36,78,161.90 paid-up capital) with Board authority for regulatory edits, and authorize the Board on BFI M&A/MOUs and CEO performance provisions.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-16",
+        "isActive": true
+    },
+    {
         "sn": 2313,
         "agmId": 5680,
         "companyId": 861,
@@ -123,6 +235,34 @@
         "agenda": "Financial Highlight of FY2082/83, Appointment of Auditors for the FY2083/84, Establishment of Board of Directors, Addendum on Company's Objectives, Amendment on Articles/Memorandum, Continuity for the Issuance of 1:1 Ratio Right Share, Authority to the Board of Directors, Book Closure and Others.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2331,
+        "agmId": 5693,
+        "companyId": 84,
+        "stockSymbol": "MNBBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "4f861d00-2bc3-4629-8c89-c27ea0d27ee3.pdf",
+        "type": "AGM",
+        "agmName": "20th",
+        "agenda": "The AGM will discuss financial reports, auditor appointment, cash dividend, proposed acquisitions, share swap ratios, valuation, capital increment, company amendments, Board authorization, book closure, and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2332,
+        "agmId": 5704,
+        "companyId": 131,
+        "stockSymbol": "MPFL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "2d04282a-9db7-4eb0-8119-db11e70136ca.jpg",
+        "type": "AGM",
+        "agmName": "29th",
+        "agenda": "FY 2082/83 annual report and financial statements (Balance Sheet as of Ashad end 2083, P&L, and cash flows), appointing the FY 2083/84 auditor and remuneration, approving a 6.50% cash dividend including tax (Rs. 2,96,92,000.00), and permitted miscellaneous items.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-22",
         "isActive": true
     },
     {
@@ -151,6 +291,48 @@
         "agenda": "The AGM will cover financial highlights, auditor appointment, dividend and bonus share distribution, director appointments, capital increment, amendments to the Memorandum, Board authorization, book closure, and Others.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2333,
+        "agmId": 5698,
+        "companyId": 755,
+        "stockSymbol": "SPC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "8dc908d2-71f5-4a60-aa8b-5cdf3a4e13f6.pdf",
+        "type": "AGM",
+        "agmName": "8TH",
+        "agenda": "Approve the Board of Directors' report for FY 2082/83;  Approve the audited financial statements and schedules for FY 2082/83; Appoint the auditor and fix remuneration for FY 2083/84 (Section 111, Companies Act, 2063); and Miscellaneous.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-14",
+        "isActive": true
+    },
+    {
+        "sn": 2334,
+        "agmId": 5705,
+        "companyId": 333,
+        "stockSymbol": "SKBBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "8b347082-3928-4650-a988-822364cc4424.pdf",
+        "type": "AGM",
+        "agmName": "25th",
+        "agenda": ", FY 2083/84 auditor appointment, and independent director notice, alongside special resolutions for a 7% bonus share issue (12% total dividend including tax), capital increment and MOA Clause 5(b)–(c) amendment, NPR 1.02 Cr CSR expense approval, and NRB/OCR/SEBON amendment authority, plus miscellaneous items requiring 7 days' prior written notice to the Chairman.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2335,
+        "agmId": 5695,
+        "companyId": 996,
+        "stockSymbol": "SANVI",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "7th",
+        "agenda": "The AGM will cover financial highlights, auditor appointment, appointment of an independent director, book closure, and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-15",
         "isActive": true
     },
     {
@@ -193,6 +375,20 @@
         "agenda": "FY 2083/084) for both the AGM and dividend distribution, without listing specific agenda items or dividend percentages, with copies sent to the Office of the Company Registrar, SEBON, CDSC, and NIMB Ace Capital Limited under Company Secretary Bishnu Prasad Regmi.",
         "agmDateBS": "2083-09-29",
         "bookCloseDateBS": "2083-09-15",
+        "isActive": true
+    },
+    {
+        "sn": 2336,
+        "agmId": 5696,
+        "companyId": 841,
+        "stockSymbol": "SMH",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "12th",
+        "agenda": "The AGM will discuss financial results, auditor appointment, cash dividend, director elections, bonus shares, capital restructuring, Board authorization, amendments to the Articles of Association, book closure, and Others.",
+        "agmDateBS": "2083-09-29",
+        "bookCloseDateBS": "2083-09-22",
         "isActive": true
     },
     {
@@ -331,6 +527,20 @@
         "type": "AGM",
         "agmName": "14th",
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
+        "agmDateBS": "2083-09-28",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2337,
+        "agmId": 5694,
+        "companyId": 102,
+        "stockSymbol": "SINDU",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "51a5c40e-82b8-411c-9a12-d77cdf633f54.pdf",
+        "type": "AGM",
+        "agmName": "10th",
+        "agenda": "Acquisition with Muktinath Bikas Bank Limited, Appointment of Valuators, Due Diligence Audit Report (DDAR), Share Swap Ratio 1:0.6, Memorandum of Understanding (MOU), Scheme of Arrangement, Authority to the Board of Directors, Book Closure and Others.",
         "agmDateBS": "2083-09-28",
         "bookCloseDateBS": "2083-09-17",
         "isActive": true
