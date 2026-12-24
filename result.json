@@ -112,6 +112,34 @@
         "isActive": true
     },
     {
+        "sn": 2342,
+        "agmId": 5710,
+        "companyId": 249,
+        "stockSymbol": "NLICL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "39th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Bonus Share, Adjustment on Fraction Share, Increment on Paid-Up Capital, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-19",
+        "isActive": true
+    },
+    {
+        "sn": 2343,
+        "agmId": 5712,
+        "companyId": 210,
+        "stockSymbol": "NIL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "31st",
+        "agenda": "Financial Highlight of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Bonus Share, Adjustment on Fraction Share, Increment on Issued/Paid-Up Capital, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-16",
+        "isActive": true
+    },
+    {
         "sn": 2327,
         "agmId": 5691,
         "companyId": 808,
@@ -179,6 +207,34 @@
         "agenda": "FY 2082/83 Financials, Auditor Appointment, Cash Dividend & Bonus Shares, Director Election, Capital Increase, MOA/AOA Amendment, Board Authorization, Iwakhola Project Loan, Book Closure & Misc.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2344,
+        "agmId": 5713,
+        "companyId": 887,
+        "stockSymbol": "SRLI",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "10th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Approval on Appointment of Director from Promoter Shareholders on a Vacant Post, Authority to the Board of Director, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
+        "sn": 2345,
+        "agmId": 5711,
+        "companyId": 921,
+        "stockSymbol": "SNLI",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "10th",
+        "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Cash Dividend, Election of Directors from Promoter Shareholders, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-19",
         "isActive": true
     },
     {
