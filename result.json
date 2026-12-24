@@ -280,6 +280,20 @@
         "isActive": true
     },
     {
+        "sn": 2361,
+        "agmId": 5730,
+        "companyId": 31,
+        "stockSymbol": "NBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "67th",
+        "agenda": "To approve financial highlights, cash dividend, bonus shares, appointment of auditors, increase in issued/paid-up capital, amendments to the Articles and Memorandum, Board authorization, book closure, and Others",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-21",
+        "isActive": true
+    },
+    {
         "sn": 2327,
         "agmId": 5691,
         "companyId": 808,
@@ -333,6 +347,20 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2362,
+        "agmId": 5729,
+        "companyId": 925,
+        "stockSymbol": "PMLI",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "",
+        "type": "AGM",
+        "agmName": "10th",
+        "agenda": "To approve financial highlights, appoint auditors, approve cash dividends and bonus shares, amend the Articles and Memorandum, increase paid-up capital, convert 10% promoter shares into ordinary shares, authorize the Board of Directors, approve book closure, and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-22",
         "isActive": true
     },
     {
