@@ -420,6 +420,20 @@
         "isActive": true
     },
     {
+        "sn": 2368,
+        "agmId": 5736,
+        "companyId": 136,
+        "stockSymbol": "PROFL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "04789da8-15a4-4cad-8e6d-1ab91b5458fd.pdf",
+        "type": "AGM",
+        "agmName": "30th",
+        "agenda": "Financial Highlights for the FY2082/83, Change in Equity, Appointment of Auditors for the FY2083/84, Amendment on Articles/Memorandum, Authority to the Board of Directors, Merger/Acquisition, Due Diligence Audit (DDA), Appointment of Valuators, Memorandum of Understanding (MOU), Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 2357,
         "agmId": 5728,
         "companyId": 800,
