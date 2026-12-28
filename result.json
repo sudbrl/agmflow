@@ -42,20 +42,6 @@
         "isActive": true
     },
     {
-        "sn": 2323,
-        "agmId": 5699,
-        "companyId": 108,
-        "stockSymbol": "BFC",
-        "fiscalYearBS": "2082/2083",
-        "fileName": "d98da4c4-d0e6-4c27-bd01-688969fff5b2.pdf",
-        "type": "AGM",
-        "agmName": "30th",
-        "agenda": "Financial Highlights of FY 2082/83 and Bookclose",
-        "agmDateBS": "2083-09-30",
-        "bookCloseDateBS": "2083-09-21",
-        "isActive": true
-    },
-    {
         "sn": 2349,
         "agmId": 5717,
         "companyId": 860,
@@ -98,6 +84,20 @@
         "isActive": true
     },
     {
+        "sn": 2363,
+        "agmId": 5734,
+        "companyId": 231,
+        "stockSymbol": "CIT",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "6c327177-6b79-44d9-85ce-92d4f9cf3238.JPG",
+        "type": "AGM",
+        "agmName": "32nd",
+        "agenda": "To approve financial highlights, cash dividend and bonus shares, elect a nominated director, appoint shareholder and director representatives as minute book signatories, approve book closure, and Others",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-21",
+        "isActive": true
+    },
+    {
         "sn": 2350,
         "agmId": 5724,
         "companyId": 686,
@@ -123,6 +123,20 @@
         "agenda": "FY 2082/83 Board Report, Financial Statements, and Auditor's Report, appointment and remuneration of the FY 2083/84 auditor, and ratification of director appointment(s), followed by miscellaneous discussion items (non-voting; written notice required 7 working days in advance.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2364,
+        "agmId": 5733,
+        "companyId": 818,
+        "stockSymbol": "DLBS",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "57b9703c-602d-4abd-8720-416e603fac58.png",
+        "type": "AGM",
+        "agmName": "8th",
+        "agenda": "Financial Highlights for the FY2082/83, Appointment of Auditors for the FY2083/84, Approval on Nomination/Appointment of Directors, Scheme on Increment on Company's Capital, Capital Structure, Merger/Acquisition, Due Diligence Audit (DDA), Appointment of Valuators, Memorandum of Understanding (MOU), Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
         "isActive": true
     },
     {
@@ -238,6 +252,20 @@
         "isActive": true
     },
     {
+        "sn": 2365,
+        "agmId": 5732,
+        "companyId": 905,
+        "stockSymbol": "ILI",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "4d92902d-3053-4a97-924c-baa6f6f970d0.pdf",
+        "type": "AGM",
+        "agmName": "10th",
+        "agenda": "Financial Highlights for the FY2082/83, Change in Equity, Appointment of Auditors for the FY2083/84, Cash Dividend, Approval on Decisions for the Continuity of Tenure of Promoter Shareholders, Election of Directors from Promoter Shareholders, Approval on Appointment of Director from Ordinary Shareholders for the Remaining Tenure, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 2308,
         "agmId": 5676,
         "companyId": 66,
@@ -322,6 +350,20 @@
         "isActive": true
     },
     {
+        "sn": 2366,
+        "agmId": 5731,
+        "companyId": 319,
+        "stockSymbol": "NUBL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "c7c5764d-0b74-42d2-9137-fa6cba95a495.pdf",
+        "type": "AGM",
+        "agmName": "28th",
+        "agenda": "Financial Highlights for the FY2082/83, Cash Dividend, Appointment of Auditors for the FY2083/84, Election, Nomination, Appointment of Directors from Promoter/Ordinary Shareholders, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-23",
+        "isActive": true
+    },
+    {
         "sn": 1,
         "agmId": 5608,
         "companyId": 762,
@@ -347,6 +389,20 @@
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-20",
+        "isActive": true
+    },
+    {
+        "sn": 2367,
+        "agmId": 5735,
+        "companyId": 134,
+        "stockSymbol": "PFL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "999a9d25-7ee3-466f-ab38-0208ed93c628.pdf",
+        "type": "AGM",
+        "agmName": "30th",
+        "agenda": "Financial Highlights for the FY2082/83, Appointment of Auditors for the FY2083/84, Election of Directors from Promoter/Ordinary Shareholders, Merger/Acquisition, MOU, DDA, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Others.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-16",
         "isActive": true
     },
     {
@@ -1825,7 +1881,7 @@
         "companyId": 1017,
         "stockSymbol": "MEPDL",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "4948d620-e32e-4b02-af69-86d1958d5b59.pdf",
         "type": "AGM",
         "agmName": "4th",
         "agenda": "FY 2082/83 Financial Highlights, approving the Cash Dividend, and appointing Auditors for FY 2083/84.  Shareholders will also address the Independent Director’s appointment, election of ordinary shareholder directors, Board authority, book closure, and miscellaneous matters.",
