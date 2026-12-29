@@ -126,6 +126,20 @@
         "isActive": true
     },
     {
+        "sn": 2369,
+        "agmId": 5738,
+        "companyId": 994,
+        "stockSymbol": "DHEL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "9f57812a-5e16-42c3-9947-b8125bae15e7.pdf",
+        "type": "AGM",
+        "agmName": "AGM",
+        "agenda": "Approve Board reports and financials (balance sheet, P&L, cash flow, audit reports) for FY 2081/082 & 2082/083; ratify FY 2082/083 auditor.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
+        "isActive": true
+    },
+    {
         "sn": 2364,
         "agmId": 5733,
         "companyId": 818,
@@ -341,7 +355,7 @@
         "companyId": 906,
         "stockSymbol": "NRM",
         "fiscalYearBS": "2082/2083",
-        "fileName": "ed5ff221-b254-4391-a124-290e0e03fbc6.pdf",
+        "fileName": "56a30607-5ad7-491c-907f-e18025198a4f.pdf",
         "type": "AGM",
         "agmName": "6th",
         "agenda": "Financial Highlights of FY2082/83, Appointment of Auditors for the FY2083/84, Book Closure and Others.",
@@ -411,7 +425,7 @@
         "companyId": 925,
         "stockSymbol": "PMLI",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "4e7caf98-d0a5-4be7-810d-4e1a4b7de01c.pdf",
         "type": "AGM",
         "agmName": "10th",
         "agenda": "To approve financial highlights, appoint auditors, approve cash dividends and bonus shares, amend the Articles and Memorandum, increase paid-up capital, convert 10% promoter shares into ordinary shares, authorize the Board of Directors, approve book closure, and Others.",
@@ -543,6 +557,20 @@
         "agenda": "To approve the financial highlights, appoint auditors, approve investments and new projects, sub-lease and management contracts, loan facilities, facility services, handover to Cristal Hospitality Pvt. Ltd., authorize the Board of Directors, approve book closure, and Others.",
         "agmDateBS": "2083-09-30",
         "bookCloseDateBS": "2083-09-16",
+        "isActive": true
+    },
+    {
+        "sn": 2370,
+        "agmId": 5737,
+        "companyId": 896,
+        "stockSymbol": "ULHC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "e7c174e7-3e42-4971-a5c6-3dc3cdd66ae9.pdf",
+        "type": "AGM",
+        "agmName": "6th",
+        "agenda": "Approval of FY 2082/83 financial statements and annual report, appointment of the auditor for FY 2083/84, issuance of right shares in a 1:1.3058 ratio (6,657,060 units worth NPR 66.57 crore) along with the utilization of its proceeds, amendment of the MoA/AoA, and authorizing the Board of Directors to execute regulatory directives and resolve any related issues.",
+        "agmDateBS": "2083-09-30",
+        "bookCloseDateBS": "2083-09-17",
         "isActive": true
     },
     {
@@ -803,7 +831,7 @@
         "companyId": 841,
         "stockSymbol": "SMH",
         "fiscalYearBS": "2082/2083",
-        "fileName": "",
+        "fileName": "d735f060-5c0f-47f4-af1d-6682ba22f5d1.pdf",
         "type": "AGM",
         "agmName": "12th",
         "agenda": "The AGM will discuss financial results, auditor appointment, cash dividend, director elections, bonus shares, capital restructuring, Board authorization, amendments to the Articles of Association, book closure, and Others.",
