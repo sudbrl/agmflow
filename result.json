@@ -1,5 +1,33 @@
 [
     {
+        "sn": 2371,
+        "agmId": 5740,
+        "companyId": 251,
+        "stockSymbol": "NLIC",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "985bda0b-08d8-45e3-86cc-6af50d174ccf.pdf",
+        "type": "AGM",
+        "agmName": "27th",
+        "agenda": "FY 2082/83 financial statements, auditor appointment, director ratifications (Purushottam Lal Sangai and Prabin Prakash Chettri), raising authorized capital to NPR 15 billion, MOA/AOA amendments (including lower board meeting allowances)",
+        "agmDateBS": "2083-10-08",
+        "bookCloseDateBS": "2083-09-24",
+        "isActive": true
+    },
+    {
+        "sn": 2372,
+        "agmId": 5739,
+        "companyId": 180,
+        "stockSymbol": "UMHL",
+        "fiscalYearBS": "2082/2083",
+        "fileName": "003f7850-2034-4d8b-99d0-ce640a4407ba.pdf",
+        "type": "AGM",
+        "agmName": "13th",
+        "agenda": "Financial Highlights of FY2082/83, Cash Dividend, Appointment of Auditors for the FY2083/84, Appointment of Independent Director, Authority to the Board of Directors for the Identification and Investment on Other Qualified Investment Area, Issuance of 1:0.65 Ratio Right Share, Increment on Company's Issued Capital, Repayment of Loan of Banks and Financial Institutions from Received Right Share Payment, Investment on Remaining Payment Via Assisting Company Modi Hydropower Investment Limited, Amendment on Articles/Memorandum, Authority to the Board of Directors, Book Closure and Miscellaneous.",
+        "agmDateBS": "2083-10-08",
+        "bookCloseDateBS": "2083-09-29",
+        "isActive": true
+    },
+    {
         "sn": 2346,
         "agmId": 5727,
         "companyId": 151,
